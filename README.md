@@ -43,8 +43,8 @@ movie-recomend-system/
 ## 🛠️ Installation & Setup
 
 ### 1. Clone the Repository
-\`\`\`bash
-git clone https://github.com/mrrihan-604/movie-recomend-system.git
+\`\`\`bash https://github.com/KChavhan17/movie-recomend-system.git
+git clone 
 cd movie-recomend-system
 \`\`\`
 
